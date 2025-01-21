@@ -39,7 +39,7 @@ namespace jsonrpc {
             STRUCT
         };
 
-        Value() : myType(Type::NIL) {}
+        Value() : myType(Type::NIL) { as.myArray = nullptr; }
 
         Value(Array value) : myType(Type::ARRAY) {
             as.myArray = new Array(std::move(value));
